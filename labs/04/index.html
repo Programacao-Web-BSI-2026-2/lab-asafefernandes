@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 04 - Imagens Responsivas e Semântica de Texto</title>
+</head>
+<body>
+    <header>
+        <h1>Laboratório 04: Imagens Responsivas e Semântica de Texto</h1>
+        <p>Disciplina de <abbr title="Programação Web">Programação Web</abbr> - IFF Campus Campos Centro</p>
+    </header>
+
+    <main>
+        <article>
+            <h2>Novo rack de servidores chega ao laboratório do BSI</h2>
+            <p>
+                Publicado em <time datetime="2026-11-23">23 de novembro de 2026</time>
+            </p>
+
+            <p>
+                A infraestrutura do campus recebeu <strong>novos servidores</strong>
+                para as disciplinas de redes e banco de dados. O professor destacou que
+                o equipamento é <em>essencial</em> para os projetos da turma.
+            </p>
+
+            <figure>
+                <picture>
+                    <source srcset="banner-desktop.avif" media="(min-width: 1024px)" type="image/avif">
+                    <source srcset="banner-mobile.webp" media="(max-width: 1023px)" type="image/webp">
+                    <img src="banner-fallback.jpg"
+                         srcset="banner-fallback.jpg 1x, banner-fallback-2x.jpg 2x"
+                         alt="Novo rack de servidores IBM do campus Campos Centro"
+                         width="800" height="450" loading="lazy">
+                </picture>
+                <figcaption>Figura 1.1: Detalhe físico da infraestrutura instalada no laboratório do IFF.</figcaption>
+            </figure>
+
+            <h3>Declaração do coordenador</h3>
+            <blockquote cite="https://www.iff.edu.br">
+                <p>Essa estrutura vai permitir que os alunos pratiquem em ambientes reais.</p>
+            </blockquote>
+            <p><cite>Coordenação do curso de Sistemas de Informação</cite></p>
+
+            <h3>Detalhes técnicos</h3>
+            <p>
+                Para acessar o servidor, use o comando <code>ssh aluno@servidor</code>
+                e pressione <kbd>Enter</kbd>. A memória total é de 64 GB
+                (2<sup>6</sup> GB) e a fórmula da água é H<sub>2</sub>O (apenas um exemplo
+                de subscrito).
+            </p>
+            <p>
+                Preço anterior: <del>R$ 10.000</del>
+                <ins>R$ 8.500</ins>.
+                <mark>Atenção:</mark> o acesso é restrito a alunos matriculados.
+            </p>
+            <p><small>Imagem ilustrativa. Os direitos pertencem ao IFF.</small></p>
+        </article>
+
+        <section>
+            <h2>Especificações dos servidores</h2>
+            <table>
+                <caption>Tabela 1: Configuração dos servidores do laboratório</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Servidor</th>
+                        <th scope="col">Processador</th>
+                        <th scope="col">Memória</th>
+                        <th scope="col">Armazenamento</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">SRV-01</th>
+                        <td>16 núcleos</td>
+                        <td>64 GB</td>
+                        <td>2 TB</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SRV-02</th>
+                        <td>8 núcleos</td>
+                        <td>32 GB</td>
+                        <td>1 TB</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td>24 núcleos</td>
+                        <td>96 GB</td>
+                        <td>3 TB</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Instituto Federal Fluminense - Campus Campos Centro</p>
+    </footer>
+</body>
+</html>
