@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Lista de Compras</h1>
+
+    <section class="formulario" aria-label="Novo item">
+      <input type="text" id="nome" aria-label="Nome do item" placeholder="Nome do item" autocomplete="off">
+      <input type="number" id="preco" aria-label="Preço unitário" placeholder="Preço (R$)" min="0" step="0.01">
+      <input type="number" id="quantidade" aria-label="Quantidade" placeholder="Qtd" min="1" step="1">
+      <input
+        type="text"
+        id="categoria"
+        aria-label="Categoria do item"
+        placeholder="Categoria (opcional, ex: Mercearia)"
+        autocomplete="off"
+      >
+      <button type="button" id="btn-adicionar">Adicionar item</button>
+    </section>
+
+    <p id="mensagem" role="status" aria-live="polite"></p>
+
+    <section class="resumo" aria-label="Resumo do orçamento">
+      <p>Itens: <strong id="qtd-itens">0</strong></p>
+      <p>Total: <strong id="total">R$ 0.00</strong></p>
+      <p>Saldo: <strong id="saldo">R$ 100.00</strong></p>
+      <p id="desconto" aria-live="polite"></p>
+      <p id="status-orcamento" role="status">Dentro do orçamento</p>
+    </section>
+
+    <ul id="lista" aria-label="Itens da lista"></ul>
+
+    <div class="acoes">
+      <button type="button" id="btn-desfazer">Desfazer último</button>
+      <button type="button" id="btn-limpar">Limpar lista</button>
+    </div>
+  </main>
+</body>
+</html>
